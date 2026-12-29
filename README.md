@@ -14,7 +14,7 @@
 
 ---
 
-## ⬇️ Download SonicFlow (Always Latest Version — v1.0.2)
+## ⬇️ Download SonicFlow (Always Latest Version — v1.0.3)
 
 These links **always download the newest version** automatically:
 
@@ -28,10 +28,9 @@ These links **always download the newest version** automatically:
 
 ---
 
-## 🆕 Latest Changes (v1.0.2)
-- **Internet Archive (`Open Archive` tab):** Browse, search, and stream Creative Commons & Public Domain music directly with zero API key needed.
-- **SQLite Upgrade Fix:** Existing `v1.0.0` Android and Windows libraries upgrade cleanly without losing tracks, playlists, or history.
-- **Explore & Music Discovery:** Live New Releases, Trending Music, Popular Artists (with opt-in Release Alerts), Albums, and Discovery Search.
+## 🆕 Latest Changes (v1.0.3)
+- **Fixed Android Startup Crash:** Replaced SQLite `fts5` (unsupported by Android's built-in SQLite) with universal `fts4` — verified launching cleanly on Android 16 (API 36.1) emulator with zero crashes.
+- **Includes Everything:** Local library, FTS4 instant search, Explore, New Releases, Trending, Open Archive (`archive.org`), Audius OML streaming, playlists, queue, sleep timer, and silent automatic updates.
 
 ---
 

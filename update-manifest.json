@@ -1,19 +1,24 @@
 {
-  "latestVersion": "1.0.2",
-  "minimumSupportedVersion": "1.0.0",
-  "versionCode": 3,
+  "latestVersion": "1.0.3",
+  "minimumSupportedVersion": "1.0.3",
+  "versionCode": 4,
   "releaseDate": "2026-12-29",
-  "releaseNotes": "SonicFlow 1.0.2 adds Internet Archive (archive.org) public-domain & Creative Commons music discovery and MP3 streaming in Explore (no API key required), fixes a critical v1.0.0 -> v1.0.1/v1.0.2 SQLite upgrade issue so existing libraries upgrade seamlessly, and eliminates all Kotlin compiler warnings.",
+  "releaseNotes": "CRITICAL FIX: SonicFlow 1.0.3 fixes the instant startup crash on Android devices caused by Android's built-in SQLite lacking FTS5 (now uses universal FTS4, verified launching cleanly on Android 16 emulator with zero crashes). Includes Explore, Audius, Internet Archive Open Audio, and all previous features.",
   "androidDownloadUrl": "https://takshbarot0001-you.github.io/SonicFlow-Downloads/releases/SonicFlow-latest.apk",
   "windowsDownloadUrl": "https://github.com/takshbarot0001-you/SonicFlow-Downloads/releases/latest/download/SonicFlow-latest.exe",
-  "androidSha256": "b5a17680712e05ae86d290d924e4a28e0bdee3aded1f248cb7032605a06e0b61",
+  "androidSha256": "d284d3b465cd0938c371dda338ca4a55140c17594c1842622b7dd31d08ccdbb9",
   "windowsSha256": "be8fbe7fc324364fb100102bf92afbf9ca705e669d44b5d7115ef54cc5a17304",
-  "androidSizeBytes": 3777118,
+  "androidSizeBytes": 3777122,
   "windowsSizeBytes": 85935616,
   "windowsPublisher": null,
-  "forceUpdate": false,
+  "forceUpdate": true,
   "androidSignerSha256": "24c697dbd87b12c7040ec74322efe5fc7aa0cb13d6324bf721a1671e741e4420",
   "previousReleases": [
+    {
+      "version": "1.0.2",
+      "releaseDate": "2026-12-29",
+      "notes": "Added Internet Archive Open Audio tab and safe SQLite discovery table creation."
+    },
     {
       "version": "1.0.1",
       "releaseDate": "2026-12-29",
@@ -22,7 +27,7 @@
     {
       "version": "1.0.0",
       "releaseDate": "2026-12-29",
-      "notes": "Initial SonicFlow 1.0.0 signed release: local music library, SQLDelight FTS5 search, playlists, queue management, sleep timer, Media3 Android playback, vlcj Windows playback, and verified HTTPS in-app updater."
+      "notes": "Initial SonicFlow 1.0.0 release."
     }
   ]
 }

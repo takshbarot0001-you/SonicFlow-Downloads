@@ -2,6 +2,12 @@
 
 All notable public releases of **SonicFlow** follow Semantic Versioning (`MAJOR.MINOR.PATCH`).
 
+## [1.0.3] — 2026-12-29
+
+### Fixed
+- **Critical Android Startup Crash (`no such module: fts5`):** Android's built-in SQLite includes **FTS4**, not **FTS5**, causing earlier APKs to crash immediately on launch. Switched `tracks_fts` to universal **FTS4** (works across Android 8–17+ and Windows Desktop) and updated `FtsQuerySanitizer` for safe cross-platform prefix queries.
+- **Verified on Android 16 (API 36.1) emulator:** Installs, launches cleanly (`COLD`, zero crashes, live foreground `MainActivity`).
+
 ## [1.0.2] — 2026-12-29
 
 ### Added
