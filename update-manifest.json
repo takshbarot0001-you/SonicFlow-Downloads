@@ -4,14 +4,14 @@
   "versionCode": 1,
   "releaseDate": "2026-12-29",
   "releaseNotes": "Initial SonicFlow 1.0.0 release: local music library scanning, SQLDelight FTS5 search, playlists, favourites, recently played, queue management, sleep timer, playback speed, Media3 background playback on Android, and vlcj/LibVLC playback with keyboard shortcuts on Windows Desktop. Added verified HTTPS in-app update checker.",
-  "androidDownloadUrl": "",
+  "androidDownloadUrl": "https://github.com/takshbarot0001-you/SonicFlow-Downloads/releases/download/v1.0.0/SonicFlow-1.0.0-debug.apk",
   "windowsDownloadUrl": "https://github.com/takshbarot0001-you/SonicFlow-Downloads/releases/download/v1.0.0/SonicFlow-1.0.0.exe",
-  "androidSha256": "",
+  "androidSha256": "345e09f361b9b7ab35ec77c85c880af929eabe9e9d4ba7d3666bd90739501346",
   "windowsSha256": "bb18b67fdd7daf96e103a00367839403a2ae8d836048b2cace01712ea612be91",
-  "androidSizeBytes": null,
+  "androidSizeBytes": 20830217,
   "windowsSizeBytes": 85587456,
   "windowsPublisher": null,
   "forceUpdate": false,
-  "notes": "Staging manifest for SonicFlow-Downloads. androidDownloadUrl and androidSha256 remain intentionally blank until a signed release APK is produced with your permanent release keystore.",
+  "notes": "Android build is currently the debug-signed preview APK (SonicFlow-1.0.0-debug.apk) for testing until a permanent release keystore is created.",
   "previousReleases": []
 }
