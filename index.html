@@ -41,8 +41,8 @@
         build playlists, control the queue, and verify every update with SHA-256 before installing.
       </p>
       <div class="hero-actions">
-        <a href="#android-card" class="btn btn-primary" id="hero-android-cta">Download for Android</a>
-        <a href="#windows-card" class="btn btn-secondary" id="hero-windows-cta">Download for Windows</a>
+        <a href="https://takshbarot0001-you.github.io/SonicFlow-Downloads/releases/SonicFlow-latest.apk" class="btn btn-primary" id="hero-android-cta" download="SonicFlow.apk">Download for Android</a>
+        <a href="https://github.com/takshbarot0001-you/SonicFlow-Downloads/releases/latest/download/SonicFlow-latest.exe" class="btn btn-secondary" id="hero-windows-cta">Download for Windows</a>
       </div>
       <p class="hero-meta">Package ID: <code>com.sonicflow.music</code> • No ads • No account required</p>
     </section>
@@ -67,11 +67,11 @@
             <span>Version: <strong id="android-version">v1.0.2</strong></span>
             <span>Size: <strong id="android-size">3.6 MB</strong></span>
           </div>
-          <a class="btn btn-primary btn-block" id="android-download-btn" href="https://takshbarot0001-you.github.io/SonicFlow-Downloads/releases/SonicFlow-1.0.2.apk" download="SonicFlow-1.0.2.apk">
-            Download SonicFlow-1.0.2.apk
+          <a class="btn btn-primary btn-block" id="android-download-btn" href="https://takshbarot0001-you.github.io/SonicFlow-Downloads/releases/SonicFlow-latest.apk" download="SonicFlow.apk">
+            Download Latest Android APK
           </a>
           <p class="fine-print" id="android-status-note">
-            Signed release APK (R8 optimized, RSA 4096-bit, APK Signature Scheme v2). Click to download immediately.
+            Always downloads the newest signed release APK. Future versions deliver automatically inside SonicFlow.
           </p>
         </article>
 
@@ -90,11 +90,11 @@
             <span>Version: <strong id="windows-version">v1.0.2</strong></span>
             <span>Size: <strong id="windows-size">82.0 MB</strong></span>
           </div>
-          <a class="btn btn-primary btn-block" id="windows-download-btn" href="https://github.com/takshbarot0001-you/SonicFlow-Downloads/releases/download/v1.0.2/SonicFlow-1.0.2.exe">
-            Download SonicFlow-1.0.2.exe
+          <a class="btn btn-primary btn-block" id="windows-download-btn" href="https://github.com/takshbarot0001-you/SonicFlow-Downloads/releases/latest/download/SonicFlow-latest.exe">
+            Download Latest Windows Installer
           </a>
           <p class="fine-print" id="windows-status-note">
-            Per-user installer. Preserves your library, playlists, and settings across updates.
+            Always downloads the newest per-user Windows installer. Preserves your library, playlists, and settings.
           </p>
         </article>
       </div>
@@ -149,21 +149,18 @@
       <div class="card table-card">
         <div class="checksum-row">
           <div>
-            <div class="checksum-label">Android APK (<span id="chk-android-ver">v1.0.0</span>)</div>
+            <div class="checksum-label">Android APK (<span id="chk-android-ver">v1.0.2</span>)</div>
             <code class="checksum-value" id="android-sha256">b5a17680712e05ae86d290d924e4a28e0bdee3aded1f248cb7032605a06e0b61</code>
           </div>
           <button class="btn btn-ghost btn-sm" data-copy-target="android-sha256">Copy</button>
         </div>
         <div class="checksum-row">
           <div>
-            <div class="checksum-label">Windows Installer (<span id="chk-windows-ver">v1.0.0</span>)</div>
+            <div class="checksum-label">Windows Installer (<span id="chk-windows-ver">v1.0.2</span>)</div>
             <code class="checksum-value" id="windows-sha256">be8fbe7fc324364fb100102bf92afbf9ca705e669d44b5d7115ef54cc5a17304</code>
           </div>
           <button class="btn btn-ghost btn-sm" data-copy-target="windows-sha256">Copy</button>
         </div>
-        <p class="fine-print manifest-line">
-          Public update manifest: <a href="./update-manifest.json">update-manifest.json</a>
-        </p>
       </div>
     </section>
 
@@ -203,7 +200,6 @@
         <a href="./INSTALLATION.md">Installation</a>
         <a href="./SECURITY.md">Security</a>
         <a href="./CHANGELOG.md">Changelog</a>
-        <a href="./update-manifest.json">Manifest JSON</a>
       </div>
     </div>
   </footer>

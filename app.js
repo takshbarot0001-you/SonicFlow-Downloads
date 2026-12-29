@@ -81,16 +81,19 @@
     setText("chk-android-ver", version);
     setText("chk-windows-ver", version);
 
+    const PERMANENT_ANDROID_URL = "https://takshbarot0001-you.github.io/SonicFlow-Downloads/releases/SonicFlow-latest.apk";
+    const PERMANENT_WINDOWS_URL = "https://github.com/takshbarot0001-you/SonicFlow-Downloads/releases/latest/download/SonicFlow-latest.exe";
+
     const androidBtn = document.getElementById("android-download-btn");
     const androidSize = formatSize(m.androidSizeBytes);
     if (m.androidDownloadUrl && m.androidDownloadUrl.startsWith("https://")) {
-      androidBtn.href = m.androidDownloadUrl;
-      androidBtn.setAttribute("download", "SonicFlow-" + m.latestVersion + ".apk");
-      androidBtn.textContent = "Download SonicFlow-" + m.latestVersion + ".apk";
+      androidBtn.href = PERMANENT_ANDROID_URL;
+      androidBtn.setAttribute("download", "SonicFlow.apk");
+      androidBtn.textContent = "Download Latest Android APK";
       androidBtn.classList.remove("disabled");
       androidBtn.removeAttribute("aria-disabled");
       setText("android-size", androidSize || "Available");
-      setText("android-status-note", "Signed release APK (R8 optimized, APK Signature Scheme v2). Click to download immediately.");
+      setText("android-status-note", "Always downloads the newest signed release APK. Future versions deliver automatically inside SonicFlow.");
     } else {
       setText("android-size", "Pending signed release");
     }
@@ -98,8 +101,8 @@
     const windowsBtn = document.getElementById("windows-download-btn");
     const windowsSize = formatSize(m.windowsSizeBytes);
     if (m.windowsDownloadUrl && m.windowsDownloadUrl.startsWith("https://")) {
-      windowsBtn.href = m.windowsDownloadUrl;
-      windowsBtn.textContent = "Download SonicFlow-" + m.latestVersion + ".exe";
+      windowsBtn.href = PERMANENT_WINDOWS_URL;
+      windowsBtn.textContent = "Download Latest Windows Installer";
       windowsBtn.classList.remove("disabled");
       windowsBtn.removeAttribute("aria-disabled");
       setText("windows-size", windowsSize || "Available");
