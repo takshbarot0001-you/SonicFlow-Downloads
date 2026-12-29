@@ -1,6 +1,12 @@
 (function () {
   "use strict";
 
+  const PERMANENT_ANDROID_URL =
+    "https://takshbarot0001-you.github.io/SonicFlow-Downloads/releases/SonicFlow-latest.apk";
+  const PERMANENT_WINDOWS_URL =
+    "https://github.com/takshbarot0001-you/SonicFlow-Downloads/releases/latest/download/SonicFlow-latest.exe";
+  const AUTO_REFRESH_INTERVAL_MS = 10 * 60 * 1000;
+
   function formatSize(bytes) {
     if (!bytes || bytes <= 0) return null;
     return (bytes / (1024 * 1024)).toFixed(1) + " MB";
@@ -17,7 +23,6 @@
     }, 2400);
   }
 
-  // Highlight recommended platform based on user agent
   function highlightPlatform() {
     const ua = navigator.userAgent || "";
     const androidCard = document.getElementById("android-card");
@@ -29,7 +34,6 @@
     }
   }
 
-  // Install guide tabs
   document.querySelectorAll(".tab").forEach(function (tab) {
     tab.addEventListener("click", function () {
       const targetId = tab.getAttribute("data-tab");
@@ -44,7 +48,6 @@
     });
   });
 
-  // Copy SHA-256 buttons
   document.querySelectorAll("[data-copy-target]").forEach(function (btn) {
     btn.addEventListener("click", function () {
       const id = btn.getAttribute("data-copy-target");
@@ -63,7 +66,6 @@
     });
   });
 
-  // Populate page dynamically from update-manifest.json
   function applyManifest(m) {
     const version = "v" + m.latestVersion;
     const setText = function (id, value) {
@@ -71,6 +73,7 @@
       if (el && value) el.textContent = value;
     };
 
+    document.title = "SonicFlow " + version + " — Official Downloads";
     setText("hero-version", version);
     setText("hero-date", m.releaseDate);
     setText("notes-version", version);
@@ -81,26 +84,29 @@
     setText("chk-android-ver", version);
     setText("chk-windows-ver", version);
 
-    const PERMANENT_ANDROID_URL = "https://takshbarot0001-you.github.io/SonicFlow-Downloads/releases/SonicFlow-latest.apk";
-    const PERMANENT_WINDOWS_URL = "https://github.com/takshbarot0001-you/SonicFlow-Downloads/releases/latest/download/SonicFlow-latest.exe";
+    const heroAndroid = document.getElementById("hero-android-cta");
+    const heroWindows = document.getElementById("hero-windows-cta");
+    if (heroAndroid) heroAndroid.href = PERMANENT_ANDROID_URL;
+    if (heroWindows) heroWindows.href = PERMANENT_WINDOWS_URL;
 
     const androidBtn = document.getElementById("android-download-btn");
     const androidSize = formatSize(m.androidSizeBytes);
-    if (m.androidDownloadUrl && m.androidDownloadUrl.startsWith("https://")) {
+    if (androidBtn && m.androidDownloadUrl && m.androidDownloadUrl.startsWith("https://")) {
       androidBtn.href = PERMANENT_ANDROID_URL;
       androidBtn.setAttribute("download", "SonicFlow.apk");
       androidBtn.textContent = "Download Latest Android APK";
       androidBtn.classList.remove("disabled");
       androidBtn.removeAttribute("aria-disabled");
       setText("android-size", androidSize || "Available");
-      setText("android-status-note", "Always downloads the newest signed release APK. Future versions deliver automatically inside SonicFlow.");
-    } else {
-      setText("android-size", "Pending signed release");
+      setText(
+        "android-status-note",
+        "Always downloads the newest signed release APK. Future versions deliver automatically inside SonicFlow."
+      );
     }
 
     const windowsBtn = document.getElementById("windows-download-btn");
     const windowsSize = formatSize(m.windowsSizeBytes);
-    if (m.windowsDownloadUrl && m.windowsDownloadUrl.startsWith("https://")) {
+    if (windowsBtn && m.windowsDownloadUrl && m.windowsDownloadUrl.startsWith("https://")) {
       windowsBtn.href = PERMANENT_WINDOWS_URL;
       windowsBtn.textContent = "Download Latest Windows Installer";
       windowsBtn.classList.remove("disabled");
@@ -130,17 +136,27 @@
         prevContainer.appendChild(row);
       });
     }
+
+    const now = new Date();
+    const hh = String(now.getHours()).padStart(2, "0");
+    const mm = String(now.getMinutes()).padStart(2, "0");
+    setText("live-sync-label", "• Live (" + hh + ":" + mm + ")");
+  }
+
+  function syncLatestRelease() {
+    const cacheBuster = Math.floor(Date.now() / 60000);
+    fetch("./update-manifest.json?t=" + cacheBuster, { cache: "no-store" })
+      .then(function (resp) {
+        if (!resp.ok) throw new Error("HTTP " + resp.status);
+        return resp.json();
+      })
+      .then(applyManifest)
+      .catch(function () {
+        // Static HTML defaults remain visible if opened offline or via file://.
+      });
   }
 
   highlightPlatform();
-
-  fetch("./update-manifest.json", { cache: "no-store" })
-    .then(function (resp) {
-      if (!resp.ok) throw new Error("Manifest HTTP " + resp.status);
-      return resp.json();
-    })
-    .then(applyManifest)
-    .catch(function () {
-      // Static HTML defaults remain visible if opened via file:// or offline.
-    });
+  syncLatestRelease();
+  window.setInterval(syncLatestRelease, AUTO_REFRESH_INTERVAL_MS);
 })();

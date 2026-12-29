@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Download SonicFlow — an original, privacy-first, offline music player for Android and Windows Desktop." />
+  <meta name="description" content="Download SonicFlow — an original, privacy-first, offline music player with live Explore, New Releases, and Open Archive discovery for Android and Windows Desktop." />
   <meta name="theme-color" content="#0B0E14" />
-  <title>SonicFlow — Official Downloads</title>
+  <title>SonicFlow v1.0.2 — Official Downloads</title>
   <link rel="icon" type="image/svg+xml" href="./assets/sonicflow-logo.svg" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
@@ -20,6 +20,7 @@
       </a>
       <nav class="header-nav" aria-label="Primary navigation">
         <a href="#downloads">Downloads</a>
+        <a href="#features">Features</a>
         <a href="#whats-new">What's New</a>
         <a href="#install">Install Guide</a>
         <a href="#checksums">Checksums</a>
@@ -37,31 +38,31 @@
       <h1>Your music, played cleanly.<br />No clutter. No tracking.</h1>
       <p class="hero-subtitle">
         SonicFlow is a fast, offline-first music player built with Kotlin Multiplatform for
-        <strong>Android</strong> and <strong>Windows Desktop</strong>. Scan your own local audio files,
-        build playlists, control the queue, and verify every update with SHA-256 before installing.
+        <strong>Android</strong> and <strong>Windows Desktop</strong>. Play your own local files,
+        discover new releases &amp; open-licensed music live, and receive automatic in-app updates.
       </p>
       <div class="hero-actions">
         <a href="https://takshbarot0001-you.github.io/SonicFlow-Downloads/releases/SonicFlow-latest.apk" class="btn btn-primary" id="hero-android-cta" download="SonicFlow.apk">Download for Android</a>
         <a href="https://github.com/takshbarot0001-you/SonicFlow-Downloads/releases/latest/download/SonicFlow-latest.exe" class="btn btn-secondary" id="hero-windows-cta">Download for Windows</a>
       </div>
-      <p class="hero-meta">Package ID: <code>com.sonicflow.music</code> • No ads • No account required</p>
+      <p class="hero-meta">Package ID: <code>com.sonicflow.music</code> • Always serves latest version • No ads • No account required</p>
     </section>
 
     <section id="downloads" class="container section">
       <h2 class="section-title">Choose your platform</h2>
-      <p class="section-subtitle">Official builds published exclusively to the public SonicFlow Downloads center.</p>
+      <p class="section-subtitle">Permanent links that always download the latest official SonicFlow build.</p>
 
       <div class="download-grid">
         <article class="card download-card" id="android-card">
           <div class="card-badge">Android</div>
           <h3>SonicFlow for Android</h3>
           <p class="card-desc">
-            Native Media3 ExoPlayer background playback, lock-screen &amp; notification controls, scoped storage / SAF folder picking, and FTS5 instant search.
+            Native Media3 ExoPlayer background playback, lock-screen &amp; notification controls, scoped storage / SAF folder picking, Explore discovery, and FTS5 instant search.
           </p>
           <ul class="req-list">
             <li>Android 8.0 Oreo (API 26) or newer</li>
             <li>Local audio access via user-granted permission or SAF</li>
-            <li>Verified APK with SHA-256 &amp; signing certificate checks</li>
+            <li>Signed release APK with SHA-256 &amp; certificate verification</li>
           </ul>
           <div class="download-meta">
             <span>Version: <strong id="android-version">v1.0.2</strong></span>
@@ -79,7 +80,7 @@
           <div class="card-badge badge-violet">Windows x64</div>
           <h3>SonicFlow for Windows</h3>
           <p class="card-desc">
-            Desktop studio layout with persistent player bar, queue side panel, keyboard shortcuts, folder scanning, and vlcj / LibVLC audio playback.
+            Desktop studio layout with persistent player bar, queue side panel, keyboard shortcuts, folder scanning, Explore discovery, and vlcj / LibVLC audio playback.
           </p>
           <ul class="req-list">
             <li>Windows 10 / 11 (64-bit)</li>
@@ -100,20 +101,45 @@
       </div>
     </section>
 
+    <section id="features" class="container section">
+      <h2 class="section-title">What's inside SonicFlow</h2>
+      <p class="section-subtitle">Built for fast offline playback and live, legitimate music discovery.</p>
+      <div class="feature-grid">
+        <div class="card feature-card">
+          <div class="feature-icon">🎵</div>
+          <h3>Local Library &amp; FTS5 Search</h3>
+          <p>Scan only folders you authorize. Instant full-text search across tracks, albums, artists, and playlists with persistent SQLDelight storage.</p>
+        </div>
+        <div class="card feature-card">
+          <div class="feature-icon">✨</div>
+          <h3>Explore &amp; New Releases</h3>
+          <p>Live New Releases, Trending Music, Popular Artists (with opt-in follow alerts), and Albums — refreshed independently without updating the app.</p>
+        </div>
+        <div class="card feature-card">
+          <div class="feature-icon">🌐</div>
+          <h3>Open Archive &amp; Audius</h3>
+          <p>Stream Creative Commons &amp; Public Domain audio from Internet Archive and Open Music License tracks from Audius directly inside SonicFlow.</p>
+        </div>
+        <div class="card feature-card">
+          <div class="feature-icon">🛡️</div>
+          <h3>Automatic In-App Updates</h3>
+          <p>New app versions are delivered directly inside SonicFlow over HTTPS and verified with SHA-256 and signing-key checks before installation.</p>
+        </div>
+      </div>
+    </section>
+
     <section id="whats-new" class="container section">
       <div class="card wide-card">
         <div class="whats-new-header">
           <div>
-            <h2 class="section-title">What's new in <span id="notes-version">v1.0.0</span></h2>
-            <p class="section-subtitle">Released <span id="notes-date">2026-12-29</span></p>
+            <h2 class="section-title">What's new in <span id="notes-version">v1.0.2</span></h2>
+            <p class="section-subtitle">Released <span id="notes-date">2026-12-29</span> <span id="live-sync-label" class="sync-label"></span></p>
           </div>
-          <a class="btn btn-ghost" href="https://github.com/takshbarot0001-you/SonicFlow-Downloads/releases" target="_blank" rel="noopener noreferrer">
-            View All GitHub Releases ↗
+          <a class="btn btn-ghost" href="https://github.com/takshbarot0001-you/SonicFlow-Downloads/releases/latest" target="_blank" rel="noopener noreferrer">
+            Latest Release Page ↗
           </a>
         </div>
-        <p class="release-notes" id="release-notes-body">
-          Initial SonicFlow 1.0.0 release: local music library scanning, SQLDelight FTS5 search, playlists, favourites, recently played, queue management, sleep timer, playback speed, Media3 background playback on Android, and vlcj/LibVLC playback with keyboard shortcuts on Windows Desktop. Added verified HTTPS in-app update checker.
-        </p>
+        <p class="release-notes" id="release-notes-body">SonicFlow 1.0.2 adds Internet Archive (archive.org) public-domain &amp; Creative Commons music discovery and MP3 streaming in Explore (no API key required), fixes a critical v1.0.0 → v1.0.1/v1.0.2 SQLite upgrade issue so existing libraries upgrade seamlessly, and eliminates all Kotlin compiler warnings.</p>
       </div>
     </section>
 
@@ -125,18 +151,18 @@
       </div>
       <div class="card tab-panel active" id="android-install" role="tabpanel">
         <ol class="steps-list">
-          <li>Download the official signed <code>SonicFlow-*.apk</code> from this page or from the app's Settings → Software Updates.</li>
-          <li>Verify the SHA-256 checksum matches the value listed in the Checksums section below.</li>
-          <li>Open the APK on your device. Android will ask you to allow installation from your browser or SonicFlow (for in-app updates) and show the standard OS confirmation screen.</li>
-          <li>Review the requested permissions (audio access, playback notifications, HTTPS update check) and confirm installation.</li>
-          <li>Never disable Google Play Protect. If Play Protect displays an unknown-developer prompt for a sideloaded app, review the source and checksum before proceeding.</li>
+          <li>Click <strong>Download for Android</strong> above to download the latest signed <code>SonicFlow.apk</code> immediately.</li>
+          <li>Verify the SHA-256 checksum matches the value listed in the Checksums section below if you wish.</li>
+          <li>Open the downloaded APK. Android will ask you to allow installation from your browser and show the standard OS confirmation screen.</li>
+          <li>Review the requested permissions (audio access, playback notifications, HTTPS connectivity) and confirm installation.</li>
+          <li>Future releases update automatically inside SonicFlow while keeping your playlists, favourites, and settings. Never disable Google Play Protect.</li>
         </ol>
       </div>
       <div class="card tab-panel" id="windows-install" role="tabpanel">
         <ol class="steps-list">
-          <li>Download <code>SonicFlow-1.0.0.exe</code> from this page or via Settings → Software Updates.</li>
-          <li>Verify the SHA-256 checksum using PowerShell: <code>Get-FileHash .\SonicFlow-1.0.0.exe -Algorithm SHA256</code>.</li>
-          <li>Ensure 64-bit <strong>VLC Media Player (3.x)</strong> is installed so SonicFlow can load LibVLC for local audio decoding.</li>
+          <li>Click <strong>Download for Windows</strong> above to download the latest <code>SonicFlow-latest.exe</code> installer.</li>
+          <li>Ensure 64-bit <strong>VLC Media Player (3.x)</strong> is installed so SonicFlow can load LibVLC for audio decoding.</li>
+          <li>Optional checksum verification in PowerShell: <code>Get-FileHash .\SonicFlow-latest.exe -Algorithm SHA256</code>.</li>
           <li>Run the installer and follow the standard setup prompts. No administrator rights are required (per-user install).</li>
           <li>Future updates preserve your database, playlists, and preferences stored in <code>%LOCALAPPDATA%\SonicFlow\data\</code>.</li>
         </ol>
@@ -145,7 +171,7 @@
 
     <section id="checksums" class="container section">
       <h2 class="section-title">SHA-256 download checksums</h2>
-      <p class="section-subtitle">Always verify downloaded files against these published SHA-256 digests before installing.</p>
+      <p class="section-subtitle">Optional digital fingerprints for verifying your downloaded installer matches the official release.</p>
       <div class="card table-card">
         <div class="checksum-row">
           <div>
@@ -185,7 +211,18 @@
     <section id="previous" class="container section">
       <h2 class="section-title">Previous releases</h2>
       <div class="card" id="previous-releases-container">
-        <p class="section-subtitle">No previous releases yet — v1.0.0 is the initial release.</p>
+        <div class="checksum-row">
+          <div>
+            <div class="checksum-label">SonicFlow v1.0.1 (2026-12-29)</div>
+            <p class="fine-print">Added Explore &amp; Music Discovery (Audius OML + Apple Music RSS metadata) and hardened Android ProGuard/R8 release keep rules.</p>
+          </div>
+        </div>
+        <div class="checksum-row">
+          <div>
+            <div class="checksum-label">SonicFlow v1.0.0 (2026-12-29)</div>
+            <p class="fine-print">Initial SonicFlow 1.0.0 signed release: local music library, SQLDelight FTS5 search, playlists, queue management, sleep timer, Media3 Android playback, vlcj Windows playback, and verified HTTPS in-app updater.</p>
+          </div>
+        </div>
       </div>
     </section>
   </main>
