@@ -84,20 +84,13 @@
     const androidBtn = document.getElementById("android-download-btn");
     const androidSize = formatSize(m.androidSizeBytes);
     if (m.androidDownloadUrl && m.androidDownloadUrl.startsWith("https://")) {
-      const isDebug = m.androidDownloadUrl.toLowerCase().includes("debug");
       androidBtn.href = m.androidDownloadUrl;
-      androidBtn.textContent = isDebug
-        ? "Download SonicFlow-" + m.latestVersion + "-debug.apk (Test APK)"
-        : "Download SonicFlow-" + m.latestVersion + ".apk";
+      androidBtn.setAttribute("download", "SonicFlow-" + m.latestVersion + ".apk");
+      androidBtn.textContent = "Download SonicFlow-" + m.latestVersion + ".apk";
       androidBtn.classList.remove("disabled");
       androidBtn.removeAttribute("aria-disabled");
       setText("android-size", androidSize || "Available");
-      setText(
-        "android-status-note",
-        isDebug
-          ? "Debug-signed preview/test APK for Android 8.0+. Production releases will use a permanent release keystore."
-          : "Signed Android APK verified with SHA-256 checksum below."
-      );
+      setText("android-status-note", "Signed release APK (R8 optimized, APK Signature Scheme v2). Click to download immediately.");
     } else {
       setText("android-size", "Pending signed release");
     }

@@ -4,26 +4,27 @@
   <p><strong>Original, offline-first music player for Android &amp; Windows Desktop</strong></p>
   <p>No ads • No tracking • Local music library • Verified HTTPS updates</p>
   <p>
-    <a href="https://takshbarot0001-you.github.io/SonicFlow-Downloads/"><strong>🌐 Open Download Website</strong></a>
+    <a href="https://takshbarot0001-you.github.io/SonicFlow-Downloads/releases/SonicFlow-1.0.0.apk"><strong>⬇️ Download Android APK (v1.0.0)</strong></a>
     &nbsp;•&nbsp;
-    <a href="https://github.com/takshbarot0001-you/SonicFlow-Downloads/releases/tag/v1.0.0"><strong>📦 Download Release v1.0.0</strong></a>
+    <a href="https://takshbarot0001-you.github.io/SonicFlow-Downloads/"><strong>🌐 Download Website</strong></a>
     &nbsp;•&nbsp;
-    <a href="./update-manifest.json"><strong>🔄 Update Manifest</strong></a>
+    <a href="https://github.com/takshbarot0001-you/SonicFlow-Downloads/releases/tag/v1.0.0"><strong>📦 Release Notes</strong></a>
   </p>
 </div>
 
 ---
 
-## ⬇️ Download SonicFlow v1.0.0
+## ⬇️ Download SonicFlow v1.0.0 (Direct Download)
 
-| Platform | File | Size | Direct Download Link | Notes |
+Click a link below to **immediately start downloading**:
+
+| Platform | File | Size | Direct Download Link | Status |
 | --- | --- | ---: | --- | --- |
-| **Android (API 26+)** | `SonicFlow-1.0.0-debug.apk` | 19.9 MB | [**⬇️ Download Android APK**](https://github.com/takshbarot0001-you/SonicFlow-Downloads/releases/download/v1.0.0/SonicFlow-1.0.0-debug.apk) | Debug-signed **preview/test build** (installable on Android 8.0+; production releases will use a permanent release keystore) |
-| **Windows Desktop (x64)** | `SonicFlow-1.0.0.exe` | 81.6 MB | [**⬇️ Download Windows Installer**](https://github.com/takshbarot0001-you/SonicFlow-Downloads/releases/download/v1.0.0/SonicFlow-1.0.0.exe) | Per-user installer for Windows 10/11 64-bit (requires [VLC 3.x x64](https://www.videolan.org/)) |
+| **Android (API 26+)** | `SonicFlow-1.0.0.apk` | 2.78 MB | [**⬇️ Download Android Release APK**](https://takshbarot0001-you.github.io/SonicFlow-Downloads/releases/SonicFlow-1.0.0.apk) | ✅ **Live (Signed Release v2)** |
+| **Android (Alternate CDN)** | `SonicFlow-1.0.0.apk` | 2.78 MB | [**⬇️ Download (raw.githubusercontent.com)**](https://raw.githubusercontent.com/takshbarot0001-you/SonicFlow-Downloads/main/releases/SonicFlow-1.0.0.apk) | ✅ **Live** |
+| **Windows Desktop (x64)** | `SonicFlow-1.0.0.exe` | 81.6 MB | [**⬇️ Download Windows Installer**](https://github.com/takshbarot0001-you/SonicFlow-Downloads/releases/download/v1.0.0/SonicFlow-1.0.0.exe) | Attach on [Release v1.0.0](https://github.com/takshbarot0001-you/SonicFlow-Downloads/releases/edit/v1.0.0) |
 
-> **All release files & checksums:** [GitHub Release v1.0.0](https://github.com/takshbarot0001-you/SonicFlow-Downloads/releases/tag/v1.0.0)
->
-> **Note:** SonicFlow's source code remains in a **private** repository. This public repository contains **only** official downloads, release notes, SHA-256 checksums, installation instructions, and the static download page.
+> **Note:** SonicFlow's source code remains in a **private** repository. This public repository contains **only** official release downloads, release notes, SHA-256 checksums, installation instructions, and the static download page.
 
 ---
 
@@ -33,17 +34,17 @@ Always verify your download matches the digest below before installing:
 
 | File | SHA-256 |
 | --- | --- |
-| `SonicFlow-1.0.0-debug.apk` | `345e09f361b9b7ab35ec77c85c880af929eabe9e9d4ba7d3666bd90739501346` |
+| `SonicFlow-1.0.0.apk` | `b5ba620d6f846eb948dea30d7180c76c61c0e12fdb01e24fac6487c04821a69e` |
 | `SonicFlow-1.0.0.exe` | `bb18b67fdd7daf96e103a00367839403a2ae8d836048b2cace01712ea612be91` |
 
-**Windows PowerShell verification:**
-```powershell
-Get-FileHash .\SonicFlow-1.0.0.exe -Algorithm SHA256
-```
+**Android APK Signing Certificate (SHA-256):**  
+`24c697dbd87b12c7040ec74322efe5fc7aa0cb13d6324bf721a1671e741e4420` (RSA 4096-bit, APK Signature Scheme v2)
 
-**Android / Linux / macOS verification:**
-```bash
-sha256sum SonicFlow-1.0.0-debug.apk
+**Verify locally:**
+```powershell
+# Windows PowerShell
+Get-FileHash .\SonicFlow-1.0.0.apk -Algorithm SHA256
+Get-FileHash .\SonicFlow-1.0.0.exe -Algorithm SHA256
 ```
 
 ---
@@ -54,7 +55,7 @@ sha256sum SonicFlow-1.0.0-debug.apk
 - **Local library:** User-authorized scanning (Android MediaStore/SAF, Windows folder picker), Albums, Artists, All Songs, Recently Played, Favourites, and custom Playlists.
 - **Instant search:** SQLDelight database with FTS5 full-text search.
 - **Player controls:** Queue management, shuffle, repeat (Off / All / One), sleep timer, playback speed (0.5×–2.0×), Dark / Light / AMOLED themes, and Windows keyboard shortcuts.
-- **Verified updates:** Built-in HTTPS update checker with SHA-256 integrity checks before launching the official OS installer.
+- **Verified updates:** Built-in HTTPS update checker with SHA-256 and signing-certificate checks before launching the official OS installer.
 
 ---
 
