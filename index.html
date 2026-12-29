@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Download SonicFlow — an original, privacy-first, offline music player for Android and Windows Desktop." />
+  <meta name="theme-color" content="#0B0E14" />
+  <title>SonicFlow — Official Downloads</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/sonicflow-logo.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <img src="./assets/sonicflow-logo.svg" alt="SonicFlow logo" class="brand-logo" width="36" height="36" />
+        <span class="brand-name">SonicFlow</span>
+      </a>
+      <nav class="header-nav" aria-label="Primary navigation">
+        <a href="#downloads">Downloads</a>
+        <a href="#whats-new">What's New</a>
+        <a href="#install">Install Guide</a>
+        <a href="#checksums">Checksums</a>
+        <a href="#security">Security</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <div class="version-pill" id="version-pill">
+        <span class="pill-dot"></span>
+        <span>Latest release: <strong id="hero-version">v1.0.0</strong> • <span id="hero-date">2026-12-29</span></span>
+      </div>
+      <h1>Your music, played cleanly.<br />No clutter. No tracking.</h1>
+      <p class="hero-subtitle">
+        SonicFlow is a fast, offline-first music player built with Kotlin Multiplatform for
+        <strong>Android</strong> and <strong>Windows Desktop</strong>. Scan your own local audio files,
+        build playlists, control the queue, and verify every update with SHA-256 before installing.
+      </p>
+      <div class="hero-actions">
+        <a href="#android-card" class="btn btn-primary" id="hero-android-cta">Download for Android</a>
+        <a href="#windows-card" class="btn btn-secondary" id="hero-windows-cta">Download for Windows</a>
+      </div>
+      <p class="hero-meta">Package ID: <code>com.sonicflow.music</code> • No ads • No account required</p>
+    </section>
+
+    <section id="downloads" class="container section">
+      <h2 class="section-title">Choose your platform</h2>
+      <p class="section-subtitle">Official builds published exclusively to the public SonicFlow Downloads center.</p>
+
+      <div class="download-grid">
+        <article class="card download-card" id="android-card">
+          <div class="card-badge">Android</div>
+          <h3>SonicFlow for Android</h3>
+          <p class="card-desc">
+            Native Media3 ExoPlayer background playback, lock-screen &amp; notification controls, scoped storage / SAF folder picking, and FTS5 instant search.
+          </p>
+          <ul class="req-list">
+            <li>Android 8.0 Oreo (API 26) or newer</li>
+            <li>Local audio access via user-granted permission or SAF</li>
+            <li>Verified APK with SHA-256 &amp; signing certificate checks</li>
+          </ul>
+          <div class="download-meta">
+            <span>Version: <strong id="android-version">v1.0.0</strong></span>
+            <span>Size: <strong id="android-size">Pending signed release</strong></span>
+          </div>
+          <a class="btn btn-primary btn-block disabled" id="android-download-btn" aria-disabled="true">
+            Signed APK Pending Release Keystore
+          </a>
+          <p class="fine-print" id="android-status-note">
+            Public Android APKs are only published after signing with the permanent release keystore.
+          </p>
+        </article>
+
+        <article class="card download-card" id="windows-card">
+          <div class="card-badge badge-violet">Windows x64</div>
+          <h3>SonicFlow for Windows</h3>
+          <p class="card-desc">
+            Desktop studio layout with persistent player bar, queue side panel, keyboard shortcuts, folder scanning, and vlcj / LibVLC audio playback.
+          </p>
+          <ul class="req-list">
+            <li>Windows 10 / 11 (64-bit)</li>
+            <li>Bundled JVM 21 runtime (no separate Java install)</li>
+            <li>Requires VLC / LibVLC 3.x x64 for audio playback</li>
+          </ul>
+          <div class="download-meta">
+            <span>Version: <strong id="windows-version">v1.0.0</strong></span>
+            <span>Size: <strong id="windows-size">81.6 MB</strong></span>
+          </div>
+          <a class="btn btn-primary btn-block" id="windows-download-btn" href="https://github.com/takshbarot0001-you/SonicFlow-Downloads/releases/download/v1.0.0/SonicFlow-1.0.0.exe">
+            Download SonicFlow-1.0.0.exe
+          </a>
+          <p class="fine-print" id="windows-status-note">
+            Per-user installer. Preserves your library, playlists, and settings across updates.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="whats-new" class="container section">
+      <div class="card wide-card">
+        <div class="whats-new-header">
+          <div>
+            <h2 class="section-title">What's new in <span id="notes-version">v1.0.0</span></h2>
+            <p class="section-subtitle">Released <span id="notes-date">2026-12-29</span></p>
+          </div>
+          <a class="btn btn-ghost" href="https://github.com/takshbarot0001-you/SonicFlow-Downloads/releases" target="_blank" rel="noopener noreferrer">
+            View All GitHub Releases ↗
+          </a>
+        </div>
+        <p class="release-notes" id="release-notes-body">
+          Initial SonicFlow 1.0.0 release: local music library scanning, SQLDelight FTS5 search, playlists, favourites, recently played, queue management, sleep timer, playback speed, Media3 background playback on Android, and vlcj/LibVLC playback with keyboard shortcuts on Windows Desktop. Added verified HTTPS in-app update checker.
+        </p>
+      </div>
+    </section>
+
+    <section id="install" class="container section">
+      <h2 class="section-title">Installation instructions</h2>
+      <div class="tabs" role="tablist">
+        <button class="tab active" role="tab" aria-selected="true" data-tab="android-install">Android</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="windows-install">Windows</button>
+      </div>
+      <div class="card tab-panel active" id="android-install" role="tabpanel">
+        <ol class="steps-list">
+          <li>Download the official signed <code>SonicFlow-*.apk</code> from this page or from the app's Settings → Software Updates.</li>
+          <li>Verify the SHA-256 checksum matches the value listed in the Checksums section below.</li>
+          <li>Open the APK on your device. Android will ask you to allow installation from your browser or SonicFlow (for in-app updates) and show the standard OS confirmation screen.</li>
+          <li>Review the requested permissions (audio access, playback notifications, HTTPS update check) and confirm installation.</li>
+          <li>Never disable Google Play Protect. If Play Protect displays an unknown-developer prompt for a sideloaded app, review the source and checksum before proceeding.</li>
+        </ol>
+      </div>
+      <div class="card tab-panel" id="windows-install" role="tabpanel">
+        <ol class="steps-list">
+          <li>Download <code>SonicFlow-1.0.0.exe</code> from this page or via Settings → Software Updates.</li>
+          <li>Verify the SHA-256 checksum using PowerShell: <code>Get-FileHash .\SonicFlow-1.0.0.exe -Algorithm SHA256</code>.</li>
+          <li>Ensure 64-bit <strong>VLC Media Player (3.x)</strong> is installed so SonicFlow can load LibVLC for local audio decoding.</li>
+          <li>Run the installer and follow the standard setup prompts. No administrator rights are required (per-user install).</li>
+          <li>Future updates preserve your database, playlists, and preferences stored in <code>%LOCALAPPDATA%\SonicFlow\data\</code>.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="checksums" class="container section">
+      <h2 class="section-title">SHA-256 download checksums</h2>
+      <p class="section-subtitle">Always verify downloaded files against these published SHA-256 digests before installing.</p>
+      <div class="card table-card">
+        <div class="checksum-row">
+          <div>
+            <div class="checksum-label">Android APK (<span id="chk-android-ver">v1.0.0</span>)</div>
+            <code class="checksum-value" id="android-sha256">Pending signed release build</code>
+          </div>
+          <button class="btn btn-ghost btn-sm" data-copy-target="android-sha256">Copy</button>
+        </div>
+        <div class="checksum-row">
+          <div>
+            <div class="checksum-label">Windows Installer (<span id="chk-windows-ver">v1.0.0</span>)</div>
+            <code class="checksum-value" id="windows-sha256">bb18b67fdd7daf96e103a00367839403a2ae8d836048b2cace01712ea612be91</code>
+          </div>
+          <button class="btn btn-ghost btn-sm" data-copy-target="windows-sha256">Copy</button>
+        </div>
+        <p class="fine-print manifest-line">
+          Public update manifest: <a href="./update-manifest.json">update-manifest.json</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="security" class="container section">
+      <h2 class="section-title">Security &amp; privacy</h2>
+      <div class="security-grid">
+        <div class="card">
+          <h3>Offline-first &amp; private</h3>
+          <p>SonicFlow scans only folders you authorize. It contains no analytics, no advertising SDKs, no telemetry, and no required user accounts.</p>
+        </div>
+        <div class="card">
+          <h3>Strict update verification</h3>
+          <p>Updates are fetched exclusively over HTTPS from approved GitHub hosts, checked against SHA-256 digests before opening the OS installer, and rejected on mismatch.</p>
+        </div>
+        <div class="card">
+          <h3>Official OS install flows</h3>
+          <p>SonicFlow never performs silent installs, never requests root privileges, and never asks you to disable Google Play Protect, Microsoft Defender, or SmartScreen.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="previous" class="container section">
+      <h2 class="section-title">Previous releases</h2>
+      <div class="card" id="previous-releases-container">
+        <p class="section-subtitle">No previous releases yet — v1.0.0 is the initial release.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="./assets/sonicflow-logo.svg" alt="" width="24" height="24" />
+        <span>SonicFlow — Original Kotlin Multiplatform Music Player</span>
+      </div>
+      <div class="footer-links">
+        <a href="./INSTALLATION.md">Installation</a>
+        <a href="./SECURITY.md">Security</a>
+        <a href="./CHANGELOG.md">Changelog</a>
+        <a href="./update-manifest.json">Manifest JSON</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="./app.js"></script>
+</body>
+</html>

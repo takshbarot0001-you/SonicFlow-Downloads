@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="96" height="96" role="img" aria-label="SonicFlow logo">
+  <defs>
+    <linearGradient id="sf-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5B8DEF" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="40" height="40" rx="10" fill="url(#sf-grad)" />
+  <rect x="16" y="20" width="3" height="8" rx="1.5" fill="#FFFFFF" />
+  <rect x="22.5" y="13" width="3" height="22" rx="1.5" fill="#FFFFFF" />
+  <rect x="29" y="17" width="3" height="14" rx="1.5" fill="#FFFFFF" />
+</svg>
