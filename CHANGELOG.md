@@ -2,6 +2,15 @@
 
 All notable public releases of **SonicFlow** follow Semantic Versioning (`MAJOR.MINOR.PATCH`).
 
+## [1.0.2] — 2026-12-29
+
+### Added
+- **Internet Archive (`archive.org`) Open Audio Provider:** Browse, search, view artwork, and lazily stream Creative Commons & Public Domain MP3 audio inside the new **Open Archive** tab in Explore (zero API key required, full attribution displayed).
+
+### Fixed
+- **Critical `v1.0.0` → `v1.0.2` SQLite upgrade fix:** Added idempotent `CREATE TABLE IF NOT EXISTS` initialization for discovery tables (`discovery_items`, `discovery_cache_meta`, `followed_artists`) inside `SonicFlowDatabaseProvider` so existing Android and Windows libraries upgrade cleanly without losing tracks, playlists, or history.
+- Eliminated all remaining Kotlin compiler warnings across `SqlDelightDiscoveryRepository`, `WindowsUpdateInstaller`, and `HomeViewModel`.
+
 ## [1.0.1] — 2026-12-29
 
 ### Added
