@@ -2,35 +2,64 @@
 
 All notable public releases of **SonicFlow** follow Semantic Versioning (`MAJOR.MINOR.PATCH`).
 
+## [2.0.0] — 2026-12-30 *(Release Candidate)*
+
+### Added
+- **Smooth Volume-Ramp Crossfade (0–10s):** Configurable crossfade transitions across track changes on both Android and Windows without dual-decoder RAM bloat.
+- **M3U / M3U8 Playlist Import & Export:** Standard `#EXTM3U` / `#EXTINF` codec matching existing library tracks safely.
+- **Backup & Safe Pre-Migration Recovery:** Additive JSON export/restore of playlists, favourites, play counts, and followed artists, plus automatic daily pre-migration `sonicflow.db.bak` backups.
+- **Library Health & Intelligence:** Duplicate detection (never deletes files automatically), missing-file reference cleanup, folder grouping, DB-level track metadata editing, and transparent rule-based local library recommendations.
+- **Android Auto Official Integration:** Upgraded `SonicFlowMediaService` to `MediaLibraryService` with `automotive_app_desc.xml` and browse tree (`Recently Played`, `Favourites`, `All Songs`), plus battery optimization guidance.
+- **Windows System Tray & Compact Mini-Player:** Native AWT `SystemTray` menu (`Show`, `Play/Pause`, `Next`, `Previous`, `Quit`) and `Ctrl+Shift+M` compact mini-player mode.
+- **Interactive Synced Lyrics & Stream Recovery:** Tap synced lyric lines to seek immediately; automatic single retry on transient HTTPS stream errors; filtered transient `disc_*` IDs out of persisted local queues.
+
+## [1.1.0] — 2026-12-30 *(Internal Build)*
+
+### Added
+- **5-Band Audio Equalizer, Bass Boost & Volume Normalization:** Real Android `AudioEffect` (`Equalizer`, `BassBoost`, `LoudnessEnhancer`) and Windows `vlcj`/LibVLC 10-band EQ mapping with 7 presets.
+- **Honest Audio Quality Indicator:** Displays actual codec, bitrate, sample rate, and channel count reported by the active playback engine (never fabricated labels).
+- **Global & Regional Explore Categories:** 15 real query-backed categories including Global Top Charts, English, Hindi, Bollywood, Gujarati, Punjabi, International, Electronic, EDM, Hip-Hop, Pop, Rock, Classical, Instrumental, and Relaxing.
+- **Synced & Offline Lyrics:** Prioritizes local sibling `.lrc` files and embedded `LYRICS` tags (Desktop via `jaudiotagger`) with optional on-demand LRCLIB fallback.
+- **Smart Playlists & Listening Statistics:** `Favourites`, `Most Played`, `Recently Played`, and `Recently Added` smart playlists plus total plays, favourites, library duration, and top artist summary.
+- **Windows Compact Mini-Player & LibVLC Detection:** Toggle `Ctrl+Shift+M` for compact always-on-top mini-player mode, plus proactive LibVLC runtime status in Settings.
+
+### Security & Fixes
+- Enforced strict Authenticode signature check in `WindowsUpdateInstaller` (unsigned executables are no longer accepted solely by checksum match).
+- Added `androidSignerSha256` verification in `AndroidUpdateInstaller` and explicit `network_security_config.xml` (`cleartextTrafficPermitted="false"`) for Android API 26–37.
+- Fixed remaining stale `FTS5` copy in `SearchScreen.kt`, website, README, and docs (SonicFlow uses universal **FTS4**).
+- Upgraded download website with manifest-driven HTTPS links, availability guards (never showing dead links as live), offline error fallback, accessible mobile navigation drawer, FAQ, Troubleshooting, Supported Platforms table, and issue-reporting links.
+- Set `"forceUpdate": false` in `update-manifest.json`.
+
 ## [1.0.3] — 2026-12-29
 
 ### Fixed
-- **Critical Android Startup Crash (`no such module: fts5`):** Android's built-in SQLite includes **FTS4**, not **FTS5**, causing earlier APKs to crash immediately on launch. Switched `tracks_fts` to universal **FTS4** (works across Android 8–17+ and Windows Desktop) and updated `FtsQuerySanitizer` for safe cross-platform prefix queries.
-- **Verified on Android 16 (API 36.1) emulator:** Installs, launches cleanly (`COLD`, zero crashes, live foreground `MainActivity`).
+- **Critical Android Startup Crash (`no such module: fts5`):** Android's built-in SQLite includes **FTS4**, not **FTS5**, causing v1.0.0–v1.0.2 APKs to crash immediately on Android launch. Switched `tracks_fts` to universal **FTS4** and updated `FtsQuerySanitizer`.
+- **Verified on Android 16 (API 36.1) emulator:** Installs and launches cleanly (`COLD`, zero crashes).
+
+### Known Limitation
+- Windows `.exe` was **not** uploaded to the `v1.0.3` GitHub Release (`assets: []`).
 
 ## [1.0.2] — 2026-12-29
 
 ### Added
-- **Internet Archive (`archive.org`) Open Audio Provider:** Browse, search, view artwork, and lazily stream Creative Commons & Public Domain MP3 audio inside the new **Open Archive** tab in Explore (zero API key required, full attribution displayed).
+- **Internet Archive (`archive.org`) Open Audio Provider** inside Explore.
+- Idempotent `CREATE TABLE IF NOT EXISTS` upgrade migration for discovery tables inside `SonicFlowDatabaseProvider`.
 
-### Fixed
-- **Critical `v1.0.0` → `v1.0.2` SQLite upgrade fix:** Added idempotent `CREATE TABLE IF NOT EXISTS` initialization for discovery tables (`discovery_items`, `discovery_cache_meta`, `followed_artists`) inside `SonicFlowDatabaseProvider` so existing Android and Windows libraries upgrade cleanly without losing tracks, playlists, or history.
-- Eliminated all remaining Kotlin compiler warnings across `SqlDelightDiscoveryRepository`, `WindowsUpdateInstaller`, and `HomeViewModel`.
+### Known Issue
+- Android APK affected by SQLite `fts5` startup crash (fixed in `v1.0.3`).
 
 ## [1.0.1] — 2026-12-29
 
 ### Added
-- **Explore & Music Discovery:** New Releases, Trending Music, Popular Artists (with opt-in Follow & New Release Alerts), Albums, Discovery Search, and Recently Added local tracks.
-- Independent live catalogue caching (`30 min` TTL, deduplication, offline fallback) using authorized public APIs (Audius OML streaming + Apple Marketing Tools RSS metadata/links only).
-- HTTPS streaming support in both Android Media3 and Windows `vlcj` playback engines for authorized Open Music License tracks, plus cached HTTPS album artwork loading.
+- **Explore & Music Discovery** (Audius OML + Apple Music RSS metadata) and hardened Android R8/ProGuard keep rules.
 
-### Fixed
-- Hardened Android R8 / ProGuard keep rules (`SonicFlowApplication`, `MainActivity`, `FileProvider`, `androidx.media3.**`, `navigation.**`, `update.**`, `discovery.**`, and `@Serializable` serializers) to prevent stripped-class launch crashes in signed release APKs.
+### Known Issue
+- Android APK affected by SQLite `fts5` startup crash (fixed in `v1.0.3`).
 
 ## [1.0.0] — 2026-12-29
 
 ### Added
-- Original Kotlin Multiplatform & Compose Multiplatform music player for Android and Windows Desktop.
-- Real audio playback: AndroidX Media3 ExoPlayer and Windows `vlcj`/LibVLC 3.x.
-- Local library scanning, SQLDelight FTS5 search, playlists, favourites, recently played, queue restore, sleep timer, playback speed (0.5x–2.0x), and Windows keyboard shortcuts.
-- Cross-platform verified HTTPS in-app update checker.
+- Initial Kotlin Multiplatform & Compose Multiplatform music player for Android and Windows Desktop (local library, playlists, queue, sleep timer, playback speed, Media3/vlcj playback, HTTPS in-app updater).
+
+### Known Issue
+- Android APK used SQLite `fts5` (unsupported by Android's built-in SQLite) and crashed on launch (fixed in `v1.0.3`).

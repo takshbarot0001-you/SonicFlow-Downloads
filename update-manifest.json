@@ -1,33 +1,45 @@
 {
-  "latestVersion": "1.0.3",
+  "latestVersion": "2.0.0",
   "minimumSupportedVersion": "1.0.3",
-  "versionCode": 4,
-  "releaseDate": "2026-12-29",
-  "releaseNotes": "CRITICAL FIX: SonicFlow 1.0.3 fixes the instant startup crash on Android devices caused by Android's built-in SQLite lacking FTS5 (now uses universal FTS4, verified launching cleanly on Android 16 emulator with zero crashes). Includes Explore, Audius, Internet Archive Open Audio, and all previous features.",
-  "androidDownloadUrl": "https://takshbarot0001-you.github.io/SonicFlow-Downloads/releases/SonicFlow-latest.apk",
-  "windowsDownloadUrl": "https://github.com/takshbarot0001-you/SonicFlow-Downloads/releases/latest/download/SonicFlow-latest.exe",
-  "androidSha256": "d284d3b465cd0938c371dda338ca4a55140c17594c1842622b7dd31d08ccdbb9",
-  "windowsSha256": "be8fbe7fc324364fb100102bf92afbf9ca705e669d44b5d7115ef54cc5a17304",
-  "androidSizeBytes": 3777122,
-  "windowsSizeBytes": 85935616,
+  "versionCode": 6,
+  "releaseDate": "2026-12-30",
+  "releaseNotes": "SonicFlow 2.0.0 adds smooth volume-ramp Crossfade (0-10s), M3U/M3U8 playlist import & export, additive JSON backup & restore with automatic daily pre-migration SQLite backups, Library Health & Intelligence (duplicate detection, missing-file cleanup, folder grouping, DB-level metadata editing, transparent rule-based recommendations), official Android Auto MediaLibraryService + voice search intent filter, Android battery optimization guidance, Windows System Tray controls + compact mini-player (Ctrl+Shift+M), interactive tap-to-seek synced lyrics, transient HTTPS stream retry, 5-band Equalizer with Bass Boost & normalization, 15 global & regional Explore categories, and hardened Authenticode / signer update verification.",
+  "androidDownloadUrl": "https://takshbarot0001-you.github.io/SonicFlow-Downloads/releases/SonicFlow-2.0.0.apk",
+  "windowsDownloadUrl": "https://github.com/takshbarot0001-you/SonicFlow-Downloads/releases/download/v2.0.0/SonicFlow-2.0.0.exe",
+  "androidSha256": "b06b8cf10d2c1bbcacab288cb80e7101b1fae6a4f52d563639d1bd9a0588b0b3",
+  "windowsSha256": "9e0f695a26a2402403f857baf2ad18a5d8bb7b6ee16c6ab4a49d290396f35f4b",
+  "androidSizeBytes": 3843550,
+  "windowsSizeBytes": 86189568,
   "windowsPublisher": null,
-  "forceUpdate": true,
   "androidSignerSha256": "24c697dbd87b12c7040ec74322efe5fc7aa0cb13d6324bf721a1671e741e4420",
+  "androidAvailable": true,
+  "windowsAvailable": false,
+  "forceUpdate": false,
   "previousReleases": [
+    {
+      "version": "1.1.0",
+      "releaseDate": "2026-12-30",
+      "notes": "Internal candidate: 5-band EQ, Bass Boost, normalization, 15 Explore categories, local .lrc/embedded lyrics, Smart Playlists, Listening Statistics, LibVLC detection, and upgraded download website."
+    },
+    {
+      "version": "1.0.3",
+      "releaseDate": "2026-12-29",
+      "notes": "Fixed critical Android startup crash by switching SQLite full-text search from FTS5 to universal FTS4. Verified launching cleanly on Android 16 emulator."
+    },
     {
       "version": "1.0.2",
       "releaseDate": "2026-12-29",
-      "notes": "Added Internet Archive Open Audio tab and safe SQLite discovery table creation."
+      "notes": "Added Internet Archive Open Audio tab and safe SQLite discovery table upgrade migration. (Android APK affected by FTS5 crash; fixed in v1.0.3.)"
     },
     {
       "version": "1.0.1",
       "releaseDate": "2026-12-29",
-      "notes": "Added Explore & Music Discovery (Audius OML + Apple Music RSS metadata) and hardened Android ProGuard/R8 release keep rules."
+      "notes": "Added Explore & Music Discovery (Audius OML + Apple Music RSS metadata) and hardened ProGuard/R8 keep rules. (Android APK affected by FTS5 crash; fixed in v1.0.3.)"
     },
     {
       "version": "1.0.0",
       "releaseDate": "2026-12-29",
-      "notes": "Initial SonicFlow 1.0.0 release."
+      "notes": "Initial SonicFlow 1.0.0 release. (Android APK affected by FTS5 crash; fixed in v1.0.3.)"
     }
   ]
 }
