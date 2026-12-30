@@ -2,7 +2,20 @@
 
 All notable public releases of **SonicFlow** follow Semantic Versioning (`MAJOR.MINOR.PATCH`).
 
-## [2.0.0] — 2026-12-30 *(Release Candidate)*
+## [2.2.0] — 2026-12-30
+
+### Added
+- **Free 24/7 Live Radio Online Streaming (`Radio Browser` community API):** Zero API key, zero 30-second limit! Stream continuous HTTPS live radio across **Bollywood, Hindi, Punjabi, Gujarati, Pop, Lo-Fi, EDM, Hip-Hop, Rock, Jazz & Classical** with automatic mirror failover (`fi1` → `de2` → `at1` → `de1`), honest codec/bitrate/country badges, and instant **Stream Live** playback on both Android and Windows.
+- Added dedicated **Live Radio** tab & 1-tap genre chips right at the front of Explore.
+
+## [2.1.0] — 2026-12-30
+
+### Added
+- **Worldwide & Bollywood Legal Music Discovery (Official Apple iTunes Search API):** Search and browse real **Bollywood, Hindi, Punjabi, Gujarati, English Pop, K-Pop, Latin, Rock, Hip-Hop, EDM, Classical, Instrumental & Relaxing** songs with high-res album artwork, **official 30-second HTTPS audio previews**, and **official full-song Apple Music links** — zero API key required and 100% legal.
+- **New Explore Tabs:** Added dedicated **Bollywood & India** and **Global Pop** tabs alongside **Full Streams (Audius)** and **Open Archive (Archive.org)**.
+- Clear `Preview` vs `Play Full` badges and `Full ↗` external link buttons.
+
+## [2.0.0] — 2026-12-30
 
 ### Added
 - **Smooth Volume-Ramp Crossfade (0–10s):** Configurable crossfade transitions across track changes on both Android and Windows without dual-decoder RAM bloat.
