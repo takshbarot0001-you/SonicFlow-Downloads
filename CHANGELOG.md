@@ -2,6 +2,19 @@
 
 All notable public releases of **SonicFlow** follow Semantic Versioning (`MAJOR.MINOR.PATCH`).
 
+## [2.4.0] — 2026-12-30
+
+### Added
+- **Free To Use (`api.freetouse.com/v3`) Royalty-Free Full-Length Streaming:** Added **1,687+ human-made, royalty-free full-length MP3 tracks** (zero API key, zero usage caps, real WebP artwork, `is_premium` tracks excluded, full artist/platform attribution displayed) inside **Explore → Full Songs** and **Search**!
+
+## [2.3.0] — 2026-12-30
+
+### Improved (Simpler, Cleaner UI — Inspired by Modern Music Apps)
+- **Redesigned Explore Screen:** Replaced 10 cluttered tabs and 4 stacked chip bars with **one clean search bar**, **5 focused tabs** (`All`, `Radio`, `India`, `Pop`, `Full Songs`), larger artwork carousels, minimal badges, and a single subtle source line.
+- **Favorite / Pin Live Radio Stations:** Tap the heart icon on any 24/7 Bollywood, Hindi, Punjabi, Gujarati, Pop, Lo-Fi, EDM, or Classical station to pin it to the top of Explore.
+- **Full-Screen Expressive Synced Lyrics:** Replaced the popup lyrics dialog with a sleek **full-screen auto-scrolling lyrics view** over a dynamic album artwork gradient, bold active line, dimmed surrounding lines, and tap-to-seek.
+- **Expanded Playlist Formats:** Added open **PLS** and **XSPF** playlist export/import alongside **M3U / M3U8**.
+
 ## [2.2.0] — 2026-12-30
 
 ### Added

@@ -1,15 +1,15 @@
 {
-  "latestVersion": "2.2.0",
+  "latestVersion": "2.4.0",
   "minimumSupportedVersion": "1.0.3",
-  "versionCode": 8,
+  "versionCode": 10,
   "releaseDate": "2026-12-30",
-  "releaseNotes": "SonicFlow 2.2.0 adds Free 24/7 Live Radio online streaming (zero API key, zero 30-second limit!) via the community Radio Browser API across Bollywood, Hindi, Punjabi, Gujarati, Pop, Lo-Fi, EDM, Hip-Hop, Rock, Jazz & Classical — with automatic mirror failover, strict HTTPS-only streams, codec/bitrate/country badges, and instant Stream Live playback alongside Official Apple iTunes Search previews, Audius OML full tracks, and Internet Archive CC/PD audio.",
-  "androidDownloadUrl": "https://takshbarot0001-you.github.io/SonicFlow-Downloads/releases/SonicFlow-2.2.0.apk",
-  "windowsDownloadUrl": "https://github.com/takshbarot0001-you/SonicFlow-Downloads/releases/download/v2.2.0/SonicFlow-2.2.0.exe",
-  "androidSha256": "fd08c30d0beda62ed5cb659d65c7cf4d3f192e3fdeb77086db671b2093384ba4",
-  "windowsSha256": "756a3801833632415f25980952503b62e69889f5cac41b275f30813294eb26dd",
-  "androidSizeBytes": 3843550,
-  "windowsSizeBytes": 86267392,
+  "releaseNotes": "SonicFlow 2.4.0 adds Free To Use (api.freetouse.com/v3) — 1,687+ human-made, royalty-free full-length MP3 tracks with WebP album artwork, zero API key, zero caps, is_premium excluded, and full artist/platform attribution right inside Explore -> Full Songs and Search. Includes v2.3.0's clean redesigned Explore UI (5 focused tabs, favorite Live Radio pinning), full-screen auto-scrolling synced lyrics with tap-to-seek, PLS/XSPF playlist support, and v2.2.0's 24/7 Free Live Radio (Bollywood, Hindi, Punjabi, Gujarati, Pop, Lo-Fi, EDM, Hip-Hop, Rock, Jazz & Classical).",
+  "androidDownloadUrl": "https://takshbarot0001-you.github.io/SonicFlow-Downloads/releases/SonicFlow-2.4.0.apk",
+  "windowsDownloadUrl": "https://github.com/takshbarot0001-you/SonicFlow-Downloads/releases/download/v2.4.0/SonicFlow-2.4.0.exe",
+  "androidSha256": "ad1d486a60e7499846e880838f7bb120bead9c8aeaad1873db566d1a06e109f5",
+  "windowsSha256": "5c0e6230a1a9500ac13756da4886d3a18c43bf567d53d65615116d63f73994e7",
+  "androidSizeBytes": 3859934,
+  "windowsSizeBytes": 86287872,
   "windowsPublisher": null,
   "androidSignerSha256": "24c697dbd87b12c7040ec74322efe5fc7aa0cb13d6324bf721a1671e741e4420",
   "androidAvailable": true,
@@ -17,39 +17,29 @@
   "forceUpdate": false,
   "previousReleases": [
     {
+      "version": "2.3.0",
+      "releaseDate": "2026-12-30",
+      "notes": "Cleaner Explore UI (5 focused tabs, larger artwork, favorite Live Radio pinning), full-screen auto-scrolling synced lyrics with dynamic backdrop & tap-to-seek, and PLS/XSPF playlist formats."
+    },
+    {
+      "version": "2.2.0",
+      "releaseDate": "2026-12-30",
+      "notes": "Free 24/7 Live Radio online streaming (Radio Browser community API) across Bollywood, Hindi, Punjabi, Gujarati, Pop, Lo-Fi, EDM, Hip-Hop, Rock, Jazz & Classical."
+    },
+    {
       "version": "2.1.0",
       "releaseDate": "2026-12-30",
-      "notes": "Worldwide & Bollywood legal music discovery via official Apple iTunes Search API (30s HTTPS previews & Apple Music links) + Bollywood & India and Global Pop Explore tabs."
+      "notes": "Worldwide & Bollywood legal music discovery via official Apple iTunes Search API (30s HTTPS previews & Apple Music links)."
     },
     {
       "version": "2.0.0",
       "releaseDate": "2026-12-30",
-      "notes": "Crossfade (0-10s), M3U import/export, additive JSON backup & restore, daily pre-migration SQLite backup, duplicate & missing-file cleanup, transparent recommendations, Android Auto MediaLibraryService, Windows System Tray & compact mini-player, tap-to-seek synced lyrics, hardened security & website."
-    },
-    {
-      "version": "1.1.0",
-      "releaseDate": "2026-12-30",
-      "notes": "Internal candidate: 5-band EQ, Bass Boost, normalization, 15 Explore categories, local .lrc/embedded lyrics, Smart Playlists, Listening Statistics, LibVLC detection."
+      "notes": "Crossfade (0-10s), M3U import/export, additive JSON backup & restore, daily pre-migration SQLite backup, duplicate & missing-file cleanup, Android Auto MediaLibraryService, Windows System Tray & compact mini-player."
     },
     {
       "version": "1.0.3",
       "releaseDate": "2026-12-29",
       "notes": "Fixed critical Android startup crash by switching SQLite full-text search from FTS5 to universal FTS4."
-    },
-    {
-      "version": "1.0.2",
-      "releaseDate": "2026-12-29",
-      "notes": "Added Internet Archive Open Audio tab and safe SQLite discovery table upgrade migration. (Android APK affected by FTS5 crash; fixed in v1.0.3.)"
-    },
-    {
-      "version": "1.0.1",
-      "releaseDate": "2026-12-29",
-      "notes": "Added Explore & Music Discovery (Audius OML + Apple Music RSS metadata) and hardened ProGuard/R8 keep rules. (Android APK affected by FTS5 crash; fixed in v1.0.3.)"
-    },
-    {
-      "version": "1.0.0",
-      "releaseDate": "2026-12-29",
-      "notes": "Initial SonicFlow 1.0.0 release. (Android APK affected by FTS5 crash; fixed in v1.0.3.)"
     }
   ]
 }
