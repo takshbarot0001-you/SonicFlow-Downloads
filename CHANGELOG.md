@@ -2,6 +2,14 @@
 
 All notable public releases of **SonicFlow** follow Semantic Versioning (`MAJOR.MINOR.PATCH`).
 
+## [2.5.0] — 2026-12-30
+
+### Improved (Modern Expressive UI Redesign)
+- **Richer, Instant-Play Home Screen:** Shows quick action pills (`Explore`, `Live Radio`, `Library`, `Playlists`), a **2-column Quick Picks grid** (local songs first, or real free full-length streams on first launch), a **24/7 Live Radio shelf** with `LIVE` badges, and clean welcoming copy (*"Your music & live radio"*). No more empty library dead-end on first open!
+- **Sleeker Library Screen:** Added a **Shuffle** button right next to **Play**, a direct **Playlists** shortcut pill, and an **Explore Free Music** call-to-action in the empty state.
+- **Upgraded Now Playing Bar:** Replaced clunky outlined buttons with a clean rounded **4-action quick strip** (`Lyrics`, `Queue`, `EQ`, `Timer`) with live active states and crisp new vector icons (`Radio`, `Equalizer`, `Lyrics`).
+- **Artist Page Polish:** Added a **Shuffle** pill next to **Play Artist**.
+
 ## [2.4.0] — 2026-12-30
 
 ### Added
